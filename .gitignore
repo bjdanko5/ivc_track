@@ -5,6 +5,7 @@ env/
 .venv/
 .env
 *.log
+*.log.*
 *.pid
 *.bak
 *.bak.*
